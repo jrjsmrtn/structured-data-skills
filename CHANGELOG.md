@@ -8,6 +8,8 @@ During development the patch level is bumped per change (`0.1.x`).
 
 ## [Unreleased]
 
+## [0.1.9] - 2026-12-07
+
 ### Fixed
 
 - **`process-structured-data`: the `awk` example reached the agent as `{print csv}`.** Claude Code replaces `$0`,

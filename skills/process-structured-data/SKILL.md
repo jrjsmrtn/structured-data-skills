@@ -3,7 +3,7 @@ name: process-structured-data
 description: Query, safely edit and lint JSON, YAML, Markdown, TOML and SQLite using format-aware tools. Use when reading a value out of a config file, editing YAML frontmatter, bumping a version across files, scripting a change to structured data, linting Markdown or checking its relative links, or when sed/grep has mangled a file.
 metadata:
   author: "Georges Martin <jrjsmrtn@gmail.com>"
-  version: "0.1.8"
+  version: "0.1.9"
 license: MIT
 ---
 
