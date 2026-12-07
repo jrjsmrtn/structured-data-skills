@@ -75,7 +75,7 @@ Worked example — a quoted field containing a comma, which is ordinary CSV:
 
 ```sh
 printf 'name,amount\n"Smith, J",150\n' > t.csv
-awk -F, 'NR==2{print $2}' t.csv                 # ->  J"      split inside the quotes
+awk -F, -v n=2 'NR==2{print $n}' t.csv         # ->  J"      split inside the quotes
 duckdb -noheader -list -c "select amount from 't.csv'"   # -> 150     correct
 ```
 
