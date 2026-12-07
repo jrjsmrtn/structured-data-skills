@@ -8,6 +8,15 @@ During development the patch level is bumped per change (`0.1.x`).
 
 ## [Unreleased]
 
+### Fixed
+
+- **`process-structured-data`: the `awk` example reached the agent as `{print csv}`.** Claude Code replaces `$0`,
+  `$1`, `$2` ... in a `SKILL.md` body with the arguments the skill was invoked with, counting from zero. Invoked with
+  `split the csv fields for me please`, the published text delivered `awk -F, 'NR==2{print csv}' t.csv` where the
+  skill says `print $2` (measured 2026-12-07; invoked with no arguments the body arrives untouched). The example now
+  passes the column as `-v n=2` and prints `$n`, so no `$` is followed by a digit; it gives the same ` J"` on BSD
+  `awk` 20200816 and GNU `awk` 5.4.2, and the fixed skill, invoked the same way, delivers the line intact.
+
 ## [0.1.8] - 2026-11-20
 
 ### Added
